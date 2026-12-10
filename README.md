@@ -40,7 +40,7 @@ Requirements
 - Network access to the SMB server
 
 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/WinPath.git
+git clone https://github.com/0xnetra/WinPath.git
 cd WinPath 
 
 2. Create a virtual environment
