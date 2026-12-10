@@ -1,0 +1,25 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Test and coverage cache
+.pytest_cache/
+.coverage
+
+# Local reports and investigation data
+reports/
+
+# Downloaded files
+downloads/
+downloads*/
+Downloads/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
